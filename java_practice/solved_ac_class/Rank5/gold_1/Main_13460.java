@@ -1,7 +1,10 @@
-package gold_1;
+package Rank5.gold_1;
 
-import java.io.*;
-import java.util.*;
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.util.ArrayDeque;
+import java.util.Queue;
+import java.util.StringTokenizer;
 
 public class Main_13460 {
 

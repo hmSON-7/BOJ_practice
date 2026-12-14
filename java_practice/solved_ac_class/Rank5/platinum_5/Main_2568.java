@@ -1,7 +1,8 @@
-package platinum_5;
+package Rank5.platinum_5;
 
-import java.io.*;
-import java.util.*;
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.util.StringTokenizer;
 
 public class Main_2568 {
 

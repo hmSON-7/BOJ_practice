@@ -5,7 +5,7 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.util.StringTokenizer;
 
-public class _6549_LargestRectangle_in_Histogram {
+public class Main_6549 {
     static int n;
     static int[] arr;
     static StringBuilder sb = new StringBuilder();

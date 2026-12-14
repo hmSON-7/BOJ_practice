@@ -1,6 +1,7 @@
-package platinum_5;
+package Rank6.platinum_5;
 
-import java.io.*;
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
 import java.util.*;
 
 public class Main_1761 {

@@ -2,7 +2,7 @@ package Rank6.platinum_5;
 
 import java.io.*;
 
-public class _1019_BookPage {
+public class Main_1019 {
     static final int UNIT = 10;
     public static void main(String[] args) throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
