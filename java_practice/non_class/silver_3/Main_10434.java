@@ -36,7 +36,7 @@ public class Main_10434 {
 
         StringTokenizer st;
         StringBuilder sb = new StringBuilder();
-        for(int i=0; i<q; i++) {
+        for(int i=1; i<=q; i++) {
             st = new StringTokenizer(br.readLine());
             int idx = Integer.parseInt(st.nextToken());
             int val = Integer.parseInt(st.nextToken());
